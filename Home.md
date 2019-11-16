@@ -19,9 +19,9 @@
 
 By following the tutorial below, you can build a free personal website quickly.
 
-- [Getting Started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-Started)
-- [Customize the Favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-Favicon)
-- [Write a new Post](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Write-a-new-Post)
+- [Getting started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started)
+- [Customize the favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-favicon)
+- [Write a new post](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Write-a-new-post)
 
 ## License
 
