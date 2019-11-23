@@ -4,24 +4,25 @@
 
 ## Features
 
-* Last modified date
+* Posts' Last Modified Date
 * Table of Contents
 * Disqus Comments
 * Syntax highlighting
-* Two-level Categories
+* Two Level Categories
 * Search
-* HTML compress
-* Atom feeds
+* HTML Compress
+* Atom Feeds
 * Google Analytics
-* Pageviews (Advanced)
-
+* GA Pageviews (Advanced)
+* SEO Tag
+* Performance Optimization
 ## Usage
 
 By following the tutorial below, you can build a free personal website quickly.
 
-- [Getting started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started)
-- [Customize the favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-favicon)
-- [Write a new post](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Write-a-new-post)
+- [Getting Started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started)
+- [Customize the Favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-favicon)
+- [Writing a New Post](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Writing-a-new-post)
 
 ## License
 
