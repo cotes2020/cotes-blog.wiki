@@ -1,10 +1,9 @@
 
-**Chirpy** is an responsive web design Jekyll theme developed using Bootstrap 4.
-
+**Chirpy** is a minimal, sidebar, responsive web design Jekyll theme, focusing on text presentation. Aim to help you easily record and share your knowledge.
 
 ## Usage
 
-By following the tutorial below, you can build a free personal website quickly.
+By following the tutorials below, you can build a free personal website quickly.
 
 - [Getting Started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started)
 - [Customize the Favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-favicon)
@@ -13,9 +12,9 @@ By following the tutorial below, you can build a free personal website quickly.
 
 ## FAQ
 
-**Q**: After deploying to GitHub Pages, when I click on a Category or Tag link, it returns "404 not found", why is that so?
+### Why do I get "404" after clicking on a category or tag link?
 
-**A**: RTFM, will you? Follow the instructions in **README** to deploy your website and make sure every step is performed successfully, then 404 won't bother you any more.
+Follow the instructions in **README** to deploy your website and make sure every step is performed successfully, then 404 won't bother you any more.
 
 ## 
 
