@@ -1,1 +1,1 @@
-For a better reading experience, please check out <https://chirpy.cotes.info/categories/tutorial/>.
+For a better reading experience, please check out <https://chirpy.cotes.info>.
