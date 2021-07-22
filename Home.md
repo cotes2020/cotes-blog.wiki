@@ -1,24 +1,16 @@
 
 **Chirpy** is a minimal, sidebar, responsive web design Jekyll theme, focusing on text presentation. Aim to help you easily record and share your knowledge.
 
-## Usage
+## Tutorials
 
-By following the tutorials below, you can build a free personal website quickly.
-
-- [Getting Started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started)
-- [Customize the Favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-favicon)
-- [Writing a New Post](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Writing-a-new-post)
-
+Please check the sidebar.
 
 ## FAQ
 
-### Why do I get "404" after clicking on a category or tag link?
+### Why is there a blank page after the website is deployed to GitHub?
 
-Follow the instructions in **README** to deploy your website and make sure every step is performed successfully, then 404 won't bother you any more.
+Please take the time to read [the tutorial on deployment](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started#deployment).
 
-## 
+### Why the website content is not updated immediately？  
 
-
-## License
-
-This project is published under the [MIT License](https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/LICENSE).
+In order to load web pages offline, we used [PWA](https://web.dev/progressive-web-apps/) in this project. Every time you use a browser to visit your website, the local cache will be displayed to you first. At the same time, a background process will check for website updates and refresh the local cache. After that, you will be able to see the latest website contents, usually this process takes tens of seconds to several minutes. If you want to see the latest content right away, please use the incognito mode of your browser.
