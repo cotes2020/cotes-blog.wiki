@@ -1,6 +1,16 @@
 
 Here are the changes in the critical files and site configuation options during the version upgrade.
 
+## Upgrading from 4.1.0 to 4.1.1
+
+See: [`e4cfc5d`](https://github.com/cotes2020/chirpy-starter/commit/e4cfc5dff63cf93535e8d8c36db833488825bfac)
+
+### Modifed
+
+- `_config.yml`: Remove option `content_lang` & `outdated`
+- `_data/locales/en.yml`
+- `_data/locales/zh-CN.yml`
+
 ## Upgrading from 4.0.x to 4.1.0
 
 See: [`8bc728c`](https://github.com/cotes2020/chirpy-starter/commit/8bc728c794b5f072850ad6774a8292c16e2349ed)
