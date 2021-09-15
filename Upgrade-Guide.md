@@ -1,6 +1,10 @@
 
 Here are the changes in the critical files and site configuation options during the version upgrade.
 
+## Upgrading from 4.1.1 to 4.2.0
+
+See: [`92d7a49`](https://github.com/cotes2020/chirpy-starter/commit/92d7a493ac108ce92ae266ca376c60fb020bf6ba)
+
 ## Upgrading from 4.1.0 to 4.1.1
 
 See: [`e4cfc5d`](https://github.com/cotes2020/chirpy-starter/commit/e4cfc5dff63cf93535e8d8c36db833488825bfac)
