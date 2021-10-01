@@ -1,5 +1,5 @@
 
-Here are the changes in the critical files and site configuation options during the version upgrade.
+Here are the changes in the critical files and site configuration options during the version upgrade.
 
 ### Upgrading from 4.2.1 to 4.3.0
 
