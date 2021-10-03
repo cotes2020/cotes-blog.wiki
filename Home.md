@@ -1,13 +1,10 @@
-
-**Chirpy** is a minimal, sidebar, responsive web design Jekyll theme, focusing on text presentation. Aim to help you easily record and share your knowledge.
-
 ## Tutorials
 
-Please check the sidebar.
+Please see the panel on the right.
 
 ## FAQ
 
-### Why is there a blank page after the website is deployed to GitHub?
+### Why is there a blank page after the website is deployed to GitHub Pages?
 
 Please take the time to read [the tutorial on deployment](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started#deployment).
 
