@@ -1,9 +1,17 @@
 
 Here are the changes in the critical files and site configuration options during the version upgrade.
 
+### Upgrading from 4.3.3 to 4.3.4
+
+See [`23942a9`](https://github.com/cotes2020/chirpy-starter/commit/23942a94b3542d38b53b94421e0cc926ae2fdcc0)
+
+### Upgrading from 4.3.0 to 4.3.3
+
+See [`66a784c`](https://github.com/cotes2020/chirpy-starter/commit/66a784cb717872dba77830fab476c39013a80867)
+
 ### Upgrading from 4.2.1 to 4.3.0
 
-See: [`8426b1b`](https://github.com/cotes2020/chirpy-starter/commit/81cc08f6b66371dfcfb92e473a8dd0ade2859961)
+See: [`ff41859 `](https://github.com/cotes2020/chirpy-starter/commit/ff4185924018f32f03880b183bd3dff0997edd13)
 
 ### Upgrading from 4.2.0 to 4.2.1
 
