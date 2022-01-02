@@ -1,1 +1,1 @@
-:bulb: For a better reading experience, please check out _<https://chirpy.cotes.info>_
+:bulb: For a better reading experience, please check out _<https://chirpy.cotes.page/>_
