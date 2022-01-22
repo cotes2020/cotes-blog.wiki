@@ -1,15 +1,15 @@
 ## Tutorials
 
-- [Getting Started](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started)
-- [Customize the Favicon](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Customize-the-favicon)
-- [Writing a New Post](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Writing-a-New-Post)
+- [Getting Started](https://cotes2020.github.io/chirpy-demo/posts/getting-started/)
+- [Customize the Favicon](https://cotes2020.github.io/chirpy-demo/posts/customize-the-favicon/)
+- [Writing a New Post](https://cotes2020.github.io/chirpy-demo/posts/write-a-new-post/)
 - [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
 
 ## FAQ
 
 ### Why is there a blank page after the website is deployed to GitHub Pages?
 
-Please take the time to read [the tutorial on deployment](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Getting-started#deployment).
+Please take the time to read [the tutorial on deployment](https://cotes2020.github.io/chirpy-demo/posts/getting-started/#deployment).
 
 ### Why the website content is not updated immediately？
 
