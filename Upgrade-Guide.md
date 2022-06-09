@@ -1,6 +1,10 @@
 
 Here are the changes in the critical files and site configuration options during the version upgrade.
 
+### Upgrading from 5.1.0 to 5.2.0
+
+See [`6c8b7ca`](https://github.com/cotes2020/chirpy-starter/commit/6c8b7ca51f03d99a6e16dc86494ab2fcedfb941a)
+
 ### Upgrading from 5.0.x to 5.1.0
 
 See [`d1ef8d4`](https://github.com/cotes2020/chirpy-starter/commit/d1ef8d42739913443a0d1ba4e0c436d31840d2b9)
