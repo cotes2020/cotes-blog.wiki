@@ -12,4 +12,5 @@
 
 - [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
 - [Development](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Development)
+- [Changelog](https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/CHANGELOG.md)
 - [FAQ](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/FAQ)
