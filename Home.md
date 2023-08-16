@@ -11,6 +11,6 @@
 ## Misc
 
 - [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
-- [Development](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Development)
+- [Development](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Development-&-Test-Environments)
 - [Changelog](https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/CHANGELOG.md)
 - [FAQ](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/FAQ)
