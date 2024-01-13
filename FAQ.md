@@ -1,3 +1,10 @@
+**Table of Contents**
+
+- [Why is there a blank page after the website is deployed to GitHub Pages?](#why-is-there-a-blank-page-after-the-website-is-deployed-to-github-pages)
+- [Why the website content is not updated immediately?](#why-the-website-content-is-not-updated-immediately)
+
+---
+
 ## Why is there a blank page after the website is deployed to GitHub Pages?
   
 Please take the time to read the [tutorial on deployment](https://chirpy.cotes.page/posts/getting-started/#deployment).

@@ -1,3 +1,10 @@
+**Table of Contents**
+
+- [Upgrade from starter](#upgrade-from-starter)
+- [Upgrade the fork](#upgrade-the-fork)
+
+---
+
 The way to update the theme depends on how you use it.
 
 ## Upgrade from starter
