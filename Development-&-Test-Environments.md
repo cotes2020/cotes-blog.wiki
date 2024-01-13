@@ -1,3 +1,18 @@
+**Table of Contents**
+
+- [Run Jekyll Server](#run-jekyll-server)
+  - [Compiling JS files](#compiling-js-files)
+  - [Setup Jekyll](#setup-jekyll)
+- [Modifying JavaScript](#modifying-javascript)
+  - [Inline JavaScript / JSON comments](#inline-javascript--json-comments)
+  - [External JavaScript](#external-javascript)
+- [How To Pass the CI Tests](#how-to-pass-the-ci-tests)
+  - [Verify the Commits](#verify-the-commits)
+  - [Check the Core Functionality](#check-the-core-functionality)
+  - [Check the SASS Code Style](#check-the-sass-code-style)
+
+---
+
 ## Run Jekyll Server
 
 ### Compiling JS files
@@ -69,17 +84,37 @@ please read the following.
 
 Before you create a git commit, please complete the following setup.
 
-Install `commitlint` & `husky`:
+If you run `npm i` once, `commitlint` and `husky` is already installed.
 
-```console
-npm i -g @commitlint/{cli,config-conventional} husky
-```
-
-And then enable `husky`:
+And then enable `husky` for the repo:
 
 ```console
 husky install
 ```
+
+Some Git GUI (such as [**Sourcetree**](https://www.sourcetreeapp.com/), [**Gitnuro**](https://gitnuro.com/), etc.) may not be able to search your system's `node.js` execution path correctly, and may break with a message: `npx: command not found!`. In this case, you need to set up a configuration file `~/.husky`:
+
+If you have a single version of `node.js`, execute the following command in the terminal.
+
+```bash
+echo "export PATH=\"$(dirname $(which node)):\$PATH\"" > ~/.huskyrc
+```
+
+If you installed `node.js` via `nvm`, create the file `~/.husky` and fill in the following:
+
+```bash
+# This loads nvm.sh, sets the correct PATH before running hook, and ensures the project version of Node
+export NVM_DIR="$HOME/.nvm"
+
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
+# If you have an .nvmrc file, we use the relevant node version
+if [ -f ".nvmrc" ]; then
+  nvm use
+fi
+```
+
+> See also: <https://typicode.github.io/husky/troubleshooting.html#command-not-found>
 
 ### Check the Core Functionality
   
