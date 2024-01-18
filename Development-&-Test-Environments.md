@@ -92,7 +92,7 @@ And then enable `husky` for the repo:
 husky install
 ```
 
-Some Git GUI (such as [**Sourcetree**](https://www.sourcetreeapp.com/), [**Gitnuro**](https://gitnuro.com/), etc.) may not be able to search your system's `node.js` execution path correctly, and may break with a message: `npx: command not found!`. In this case, you need to set up a configuration file `~/.husky`:
+Some Git GUI (such as [**Sourcetree**](https://www.sourcetreeapp.com/), [**Gitnuro**](https://gitnuro.com/), etc.) may not be able to search your system's `node.js` execution path correctly, and may break with a message: `npx: command not found!`. In this case, you need to set up a configuration file `~/.huskyrc`:
 
 If you have a single version of `node.js`, execute the following command in the terminal.
 
@@ -100,7 +100,7 @@ If you have a single version of `node.js`, execute the following command in the 
 echo "export PATH=\"$(dirname $(which node)):\$PATH\"" > ~/.huskyrc
 ```
 
-If you installed `node.js` via `nvm`, create the file `~/.husky` and fill in the following:
+If you installed `node.js` via `nvm`, create the file `~/.huskyrc` and fill in the following:
 
 ```bash
 # This loads nvm.sh, sets the correct PATH before running hook, and ensures the project version of Node
