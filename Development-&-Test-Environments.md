@@ -10,6 +10,8 @@
   - [Verify the Commits](#verify-the-commits)
   - [Check the Core Functionality](#check-the-core-functionality)
   - [Check the SASS Code Style](#check-the-sass-code-style)
+- [Maintaining the project](#maintaining-the-project)
+  - [Managing the `hotfix` branches](#managing-the-hotfix-branches)
 
 ---
 
@@ -29,7 +31,7 @@ The compiled output (`*.min.js`) will be in `assets/js/dist/`.
 ### Setup Jekyll
 
 Follow the instructions in the [Jekyll Docs][jekyll-docs] to complete the installation of the basic environment.
-[Git](https://git-scm.com/) also needs to be installed.  
+[Git](https://git-scm.com/) also needs to be installed.
 
 Before the first run, go to the root directory and install the dependencies:
 
@@ -56,7 +58,7 @@ breaks the HTML structure.
 
 ### External JavaScript
 
-If you changed the files in the `_javascript/` directory, 
+If you changed the files in the `_javascript/` directory,
 then you need to rebuild the JS. During the development, real-time debugging can be performed through the following
 commands:
 
@@ -117,7 +119,7 @@ fi
 > See also: <https://typicode.github.io/husky/troubleshooting.html#command-not-found>
 
 ### Check the Core Functionality
-  
+
 ```console
 bash ./tools/test
 ```
@@ -127,6 +129,18 @@ bash ./tools/test
 ```console
 npm test
 ```
+
+## Maintaining the project
+
+### Managing the `hotfix` branches
+
+> The name of a `hotfix` branch is `hotfix/<major>.<minor>.<patch>`, e.g. `hotfix/3.2.1`.
+
+1. Create a new `hotfix` branch from the `production` branch (on GitHub).
+2. Commit the patch to the `hotfix` branch:
+   1. Create a `patch` branch on the `hotfix` branch and commit the changes.
+   2. Create a PR for the `patch` branch on GitHub and merge it into the `hotfix` branch.
+3. After all patches have been committed to the `hotfix` branch via _Pull Request_, the maintainer can checkout `hotfix` branch on the local machine and run `tools/release` to release it.
 
 [jekyll-docs]: https://jekyllrb.com/docs/installation/
 [front-matter]: https://jekyllrb.com/docs/front-matter/
