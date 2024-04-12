@@ -134,13 +134,15 @@ npm test
 
 ### Managing the `hotfix` branches
 
-> The name of a `hotfix` branch is `hotfix/<major>.<minor>.<patch>`, e.g. `hotfix/3.2.1`.
+> The `hotfix` branch naming format is `hotfix/<MAJOR>.<MINOR>.<PATCH>`, e.g. `hotfix/3.2.1`.
 
 1. Create a new `hotfix` branch from the `production` branch (on GitHub).
-2. Commit the patch to the `hotfix` branch:
-   1. Create a `patch` branch on the `hotfix` branch and commit the changes.
-   2. Create a PR for the `patch` branch on GitHub and merge it into the `hotfix` branch.
-3. After all patches have been committed to the `hotfix` branch via _Pull Request_, the maintainer can checkout `hotfix` branch on the local machine and run `tools/release` to release it.
+2. Commit the patch to the `hotfix` branch by:
+
+   1. Branch from `hotfix` and then commit patches to the new `patch` branch.
+   2. Create a PR for the `patch` branch on GitHub, then squash merge into into the `hotfix` branch.
+
+3. When hot-fixes is done, create a PR for the `hotfix` branch and merge it into the `production` branch (using the `--no-ff` option).
 
 [jekyll-docs]: https://jekyllrb.com/docs/installation/
 [front-matter]: https://jekyllrb.com/docs/front-matter/
