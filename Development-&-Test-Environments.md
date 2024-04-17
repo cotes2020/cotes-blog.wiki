@@ -52,9 +52,7 @@ If your changes involve JavaScript, please read the following sections.
 ### Inline JavaScript / JSON comments
 
 For inline JS (code between `<script>` and `</script>`) or JS / JSON file containing [Front Matter][front-matter],
-if you want to add comments to it, please use `/* */` instead of two slashes `//`. Because in a production environment,
-[jekyll-compress-html][html-compressor] will compress the HTML file, but it does not handle `//` correctly and therefore
-breaks the HTML structure.
+if you want to add comments to it, please use `{%- comment -%}` and `{%- endcomment -%}` instead of two slashes `//` (e.g. `{%- comment -%} code comment message {%- endcomment -%}` ). This is because in a _production_ environment, [jekyll-compress-html][html-compressor] compresses HTML files, but does not recognize `//` correctly and thus breaking the HTML structure as a result.
 
 ### External JavaScript
 
