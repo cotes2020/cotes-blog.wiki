@@ -5,7 +5,9 @@
 
 ---
 
-The way to update the theme depends on how you use it.
+Before upgrading you should read the [release notes][releases] and then the latest version of this guide.
+
+[releases]: https://github.com/cotes2020/jekyll-theme-chirpy/releases
 
 ## Upgrade from starter
 
@@ -38,7 +40,7 @@ _<https://github.com/cotes2020/chirpy-starter/compare/v4.0.0...v5.0.0>_
 If you forked from the source project (there will be `gemspec` in the `Gemfile` of your site), then merge the [latest upstream tags][latest-tag] into your Jekyll site to complete the upgrade.
 The merge is likely to conflict with your local modifications. Please be patient and careful to resolve these conflicts.
 
-Starting with `v5.6.0`, the JS distribution files have been removed from the repository, so for all future upgrades, you should compile the JS files yourself.
+JS distribution files have been removed since [`v5.6.0`][v5.6.0], and Bootstrap CSS has been lean since [`v7.0.0`][v7.0.0]. So for all future upgrades, you should compile the CSS/JS files yourself.
 
 ```console
 npm run build
@@ -47,8 +49,10 @@ npm run build
 And then make sure to add them to your repository files.
 
 ```console
-git add assets/js/dist -f
+git add assets/js/dist _sass/dist -f
 ```
 
 [starter]: https://github.com/cotes2020/chirpy-starter
 [latest-tag]: https://github.com/cotes2020/jekyll-theme-chirpy/tags
+[v7.0.0]: https://github.com/cotes2020/jekyll-theme-chirpy/releases/tag/v7.0.0
+[v5.6.0]: https://github.com/cotes2020/jekyll-theme-chirpy/releases/tag/v5.6.0

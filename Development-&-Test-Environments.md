@@ -1,10 +1,10 @@
 **Table of Contents**
 
 - [Run Jekyll Server](#run-jekyll-server)
-  - [Compiling JS files](#compiling-js-files)
+  - [Compiling CSS/JS files](#compiling-cssjs-files)
   - [Setup Jekyll](#setup-jekyll)
 - [Modifying JavaScript](#modifying-javascript)
-  - [Inline JavaScript / JSON comments](#inline-javascript--json-comments)
+  - [Inline JavaScript/JSON comments](#inline-javascriptjson-comments)
   - [External JavaScript](#external-javascript)
 - [How To Pass the CI Tests](#how-to-pass-the-ci-tests)
   - [Verify the Commits](#verify-the-commits)
@@ -17,7 +17,7 @@
 
 ## Run Jekyll Server
 
-### Compiling JS files
+### Compiling CSS/JS files
 
 To run the project, you need to compile JS for it. So setup [Node.js](https://nodejs.org/) first, then run the following
 command.
@@ -26,7 +26,7 @@ command.
 npm i && npm run build
 ```
 
-The compiled output (`*.min.js`) will be in `assets/js/dist/`.
+The compiled output will be in `assets/js/dist/` and `_sass/dist/`.
 
 ### Setup Jekyll
 
@@ -49,7 +49,7 @@ And then start the local server.
 
 If your changes involve JavaScript, please read the following sections.
 
-### Inline JavaScript / JSON comments
+### Inline JavaScript/JSON comments
 
 For inline JS (code between `<script>` and `</script>`) or JS / JSON file containing [Front Matter][front-matter],
 if you want to add comments to it, please use `{%- comment -%}` and `{%- endcomment -%}` instead of two slashes `//` (e.g. `{%- comment -%} code comment message {%- endcomment -%}` ). This is because in a _production_ environment, [jekyll-compress-html][html-compressor] compresses HTML files, but does not recognize `//` correctly and thus breaking the HTML structure as a result.
@@ -69,11 +69,11 @@ Firstly, start a Jekyll server:
 And then open a new terminal sessioin and run:
 
 ```console
-npm run watch
+npm run watch:js
 ```
 
 When you are finished developing, press <kbd>ctrl</kbd> + <kbd>C</kbd> to end the `npm` process above, and then run the
-`npm run build` command. The new compressed JS files will be exported to `assets/js/dist/`.
+`npm run build:js` command. The new compressed JS files will be exported to `assets/js/dist/`.
 
 ## How To Pass the CI Tests
 
