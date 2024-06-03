@@ -1,8 +1,6 @@
 **Table of Contents**
 
-- [Run Jekyll Server](#run-jekyll-server)
-  - [Compiling CSS/JS files](#compiling-cssjs-files)
-  - [Setup Jekyll](#setup-jekyll)
+- [Startup](#startup)
 - [Modifying JavaScript](#modifying-javascript)
   - [Inline JavaScript/JSON comments](#inline-javascriptjson-comments)
   - [External JavaScript](#external-javascript)
@@ -15,35 +13,20 @@
 
 ---
 
-## Run Jekyll Server
+## Startup
 
-### Compiling CSS/JS files
+Install [VS Code][vscode], [Dev Containers][extension], and [Docker][docker].
 
-To run the project, you need to compile JS for it. So setup [Node.js](https://nodejs.org/) first, then run the following
-command.
-
-```console
-npm i && npm run build
-```
-
-The compiled output will be in `assets/js/dist/` and `_sass/dist/`.
-
-### Setup Jekyll
-
-Follow the instructions in the [Jekyll Docs][jekyll-docs] to complete the installation of the basic environment.
-[Git](https://git-scm.com/) also needs to be installed.
-
-Before the first run, go to the root directory and install the dependencies:
+Next, fork this repository and then open VS Code to [clone your repo in container volume][clone-in-vol]. Wait a few minutes for Docker to create the container, and once everything is ready, you can start the Jekyll server in the VS Code terminal:
 
 ```console
-bundle
+./tools/run.sh
 ```
 
-And then start the local server.
-
-```console
-./tools/run
-```
+[vscode]: https://code.visualstudio.com/
+[extension]: https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers
+[docker]: https://docs.docker.com/get-docker/
+[clone-in-vol]: https://code.visualstudio.com/docs/devcontainers/containers#_quick-start-open-a-git-repository-or-github-pr-in-an-isolated-container-volume
 
 ## Modifying JavaScript
 
@@ -63,7 +46,7 @@ commands:
 Firstly, start a Jekyll server:
 
 ```console
-./tools/run
+./tools/run.sh
 ```
 
 And then open a new terminal sessioin and run:
@@ -119,7 +102,7 @@ fi
 ### Check the Core Functionality
 
 ```console
-bash ./tools/test
+bash ./tools/test.sh
 ```
 
 ### Check the SASS Code Style

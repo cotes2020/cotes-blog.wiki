@@ -6,6 +6,6 @@
 - **Showcase**
   - [Text and Typography](https://chirpy.cotes.page/posts/text-and-typography/)
 - **Misc**
-  - [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
   - [Development](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Development-&-Test-Environments)
+  - [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
   - [FAQ](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/FAQ)
