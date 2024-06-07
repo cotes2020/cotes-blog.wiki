@@ -5,7 +5,7 @@
   - [Inline JavaScript/JSON comments](#inline-javascriptjson-comments)
   - [External JavaScript](#external-javascript)
 - [How To Pass the CI Tests](#how-to-pass-the-ci-tests)
-  - [Verify the Commits](#verify-the-commits)
+  - [Check commit messages](#check-commit-messages)
   - [Check the Core Functionality](#check-the-core-functionality)
   - [Check the SASS Code Style](#check-the-sass-code-style)
 - [Maintaining the project](#maintaining-the-project)
@@ -63,41 +63,14 @@ When you are finished developing, press <kbd>ctrl</kbd> + <kbd>C</kbd> to end th
 This project has [CI][ci] turned on. In order for your pull request to pass the test,
 please read the following.
 
-### Verify the Commits
+### Check commit messages
 
-Before you create a git commit, please complete the following setup.
+Once you've run command `npm install` in the root directory of the repository, [`commit-lint`][commitlint] is activated. Every commit you created will be checked to ensure it meets the requirements of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
-If you run `npm i` once, `commitlint` and `husky` is already installed.
-
-And then enable `husky` for the repo:
-
-```console
-husky install
-```
-
-Some Git GUI (such as [**Sourcetree**](https://www.sourcetreeapp.com/), [**Gitnuro**](https://gitnuro.com/), etc.) may not be able to search your system's `node.js` execution path correctly, and may break with a message: `npx: command not found!`. In this case, you need to set up a configuration file `~/.huskyrc`:
-
-If you have a single version of `node.js`, execute the following command in the terminal.
-
-```bash
-echo "export PATH=\"$(dirname $(which node)):\$PATH\"" > ~/.huskyrc
-```
-
-If you installed `node.js` via `nvm`, create the file `~/.huskyrc` and fill in the following:
-
-```bash
-# This loads nvm.sh, sets the correct PATH before running hook, and ensures the project version of Node
-export NVM_DIR="$HOME/.nvm"
-
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-
-# If you have an .nvmrc file, we use the relevant node version
-if [ -f ".nvmrc" ]; then
-  nvm use
-fi
-```
-
-> See also: <https://typicode.github.io/husky/troubleshooting.html#command-not-found>
+> [!IMPORTANT]
+> If you use a Node version manager and want to use Git hooks through Git GUIs, you might encounter a "command not found" error when committing your changes.
+>
+> For more information on the cause and solution, refer to the Husky docs: "[Node Version Managers and GUIs](https://typicode.github.io/husky/how-to.html#node-version-managers-and-guis)".
 
 ### Check the Core Functionality
 
@@ -125,7 +98,7 @@ npm test
 
 3. When hot-fixes is done, create a PR for the `hotfix` branch and merge it into the `production` branch (using the `--no-ff` option).
 
-[jekyll-docs]: https://jekyllrb.com/docs/installation/
 [front-matter]: https://jekyllrb.com/docs/front-matter/
 [html-compressor]: https://github.com/penibelst/jekyll-compress-html
 [ci]: https://en.wikipedia.org/wiki/Continuous_integration
+[commitlint]: https://commitlint.js.org/
