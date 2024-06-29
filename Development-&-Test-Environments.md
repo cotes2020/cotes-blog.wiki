@@ -4,8 +4,8 @@
 - [Modifying JavaScript](#modifying-javascript)
   - [Inline JavaScript/JSON comments](#inline-javascriptjson-comments)
   - [External JavaScript](#external-javascript)
-- [How To Pass the CI Tests](#how-to-pass-the-ci-tests)
-  - [Check commit messages](#check-commit-messages)
+- [How to Pass the CI Tests](#how-to-pass-the-ci-tests)
+  - [Check Commit Messages](#check-commit-messages)
   - [Check the Core Functionality](#check-the-core-functionality)
   - [Check the SASS Code Style](#check-the-sass-code-style)
 - [Maintaining the project](#maintaining-the-project)
@@ -34,14 +34,11 @@ If your changes involve JavaScript, please read the following sections.
 
 ### Inline JavaScript/JSON comments
 
-For inline JS (code between `<script>` and `</script>`) or JS / JSON file containing [Front Matter][front-matter],
-if you want to add comments to it, please use `{%- comment -%}` and `{%- endcomment -%}` instead of two slashes `//` (e.g. `{%- comment -%} code comment message {%- endcomment -%}` ). This is because in a _production_ environment, [jekyll-compress-html][html-compressor] compresses HTML files, but does not recognize `//` correctly and thus breaking the HTML structure as a result.
+For inline JS (code between `<script>` and `</script>`) or JS / JSON file containing [Front Matter][front-matter], use `{%- comment -%}` and `{%- endcomment -%}` for comments instead of two slashes `//`. For example: `{%- comment -%} code comment message {%- endcomment -%}`. This is because in a _production_ environment, [jekyll-compress-html][html-compressor] compresses HTML files but does not recognize `//` correctly, which can break the HTML structure.
 
 ### External JavaScript
 
-If you changed the files in the `_javascript/` directory,
-then you need to rebuild the JS. During the development, real-time debugging can be performed through the following
-commands:
+If you changed the files in the `_javascript/` directory, you need to rebuild the JS.  During development, real-time debugging can be performed with the following commands:
 
 Firstly, start a Jekyll server:
 
@@ -49,7 +46,7 @@ Firstly, start a Jekyll server:
 ./tools/run.sh
 ```
 
-And then open a new terminal sessioin and run:
+And then open a new terminal session and run:
 
 ```console
 npm run watch:js
@@ -58,14 +55,13 @@ npm run watch:js
 When you are finished developing, press <kbd>ctrl</kbd> + <kbd>C</kbd> to end the `npm` process above, and then run the
 `npm run build:js` command. The new compressed JS files will be exported to `assets/js/dist/`.
 
-## How To Pass the CI Tests
+## How to Pass the CI Tests
 
-This project has [CI][ci] turned on. In order for your pull request to pass the test,
-please read the following.
+This project has [CI][ci] enabled. To ensure your Pull Request passes the tests, please follow these guidelines.
 
-### Check commit messages
+### Check Commit Messages
 
-Once you've run command `npm install` in the root directory of the repository, [`commit-lint`][commitlint] is activated. Every commit you created will be checked to ensure it meets the requirements of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Once you've run `npm install` in the root directory of the repository, [`commit-lint`][commitlint] is activated. Every commit you create will be checked to ensure it meets the requirements of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 > [!IMPORTANT]
 > If you use a Node version manager and want to use Git hooks through Git GUIs, you might encounter a "command not found" error when committing your changes.
@@ -93,10 +89,10 @@ npm test
 1. Create a new `hotfix` branch from the `production` branch (on GitHub).
 2. Commit the patch to the `hotfix` branch by:
 
-   1. Branch from `hotfix` and then commit patches to the new `patch` branch.
-   2. Create a PR for the `patch` branch on GitHub, then squash merge into into the `hotfix` branch.
+   1. Branching from `hotfix` and then committing patches to the new `patch` branch.
+   2. Creating a PR for the `patch` branch on GitHub, then squash merge it into the `hotfix` branch.
 
-3. When hot-fixes is done, create a PR for the `hotfix` branch and merge it into the `production` branch (using the `--no-ff` option).
+3. When hotfixes are done, create a PR for the `hotfix` branch and merge it into the `production` branch using the `--no-ff` option.
 
 [front-matter]: https://jekyllrb.com/docs/front-matter/
 [html-compressor]: https://github.com/penibelst/jekyll-compress-html
