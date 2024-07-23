@@ -4,10 +4,10 @@
 - [Modifying JavaScript](#modifying-javascript)
   - [Inline JavaScript/JSON comments](#inline-javascriptjson-comments)
   - [External JavaScript](#external-javascript)
-- [How to Pass the CI Tests](#how-to-pass-the-ci-tests)
-  - [Check Commit Messages](#check-commit-messages)
-  - [Check the Core Functionality](#check-the-core-functionality)
-  - [Check the SASS Code Style](#check-the-sass-code-style)
+- [How to pass the CI tests](#how-to-pass-the-ci-tests)
+  - [Check commit messages](#check-commit-messages)
+  - [Check the core functionality](#check-the-core-functionality)
+  - [Check the SASS code style](#check-the-sass-code-style)
 - [Maintaining the project](#maintaining-the-project)
   - [Managing the `hotfix` branches](#managing-the-hotfix-branches)
 
@@ -55,11 +55,11 @@ npm run watch:js
 When you are finished developing, press <kbd>ctrl</kbd> + <kbd>C</kbd> to end the `npm` process above, and then run the
 `npm run build:js` command. The new compressed JS files will be exported to `assets/js/dist/`.
 
-## How to Pass the CI Tests
+## How to pass the CI tests
 
 This project has [CI][ci] enabled. To ensure your Pull Request passes the tests, please follow these guidelines.
 
-### Check Commit Messages
+### Check commit messages
 
 Once you've run `npm install` in the root directory of the repository, [`commit-lint`][commitlint] is activated. Every commit you create will be checked to ensure it meets the requirements of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
@@ -68,13 +68,13 @@ Once you've run `npm install` in the root directory of the repository, [`commit-
 >
 > For more information on the cause and solution, refer to the Husky docs: "[Node Version Managers and GUIs](https://typicode.github.io/husky/how-to.html#node-version-managers-and-guis)".
 
-### Check the Core Functionality
+### Check the core functionality
 
 ```console
 bash ./tools/test.sh
 ```
 
-### Check the SASS Code Style
+### Check the SASS code style
 
 ```console
 npm test

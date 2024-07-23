@@ -1,12 +1,12 @@
 **Table of Contents**
 
-- [Upgrade from Starter](#upgrade-from-starter)
-- [Upgrade the Fork](#upgrade-the-fork)
-- [Major Version Upgrades](#major-version-upgrades)
+- [Upgrade from starter](#upgrade-from-starter)
+- [Upgrade the fork](#upgrade-the-fork)
+- [Major version upgrades](#major-version-upgrades)
 
 ---
 
-## Upgrade from Starter
+## Upgrade from starter
 
 If you are using the theme gem (there will be `gem "jekyll-theme-chirpy"` in the `Gemfile`), edit the `Gemfile` and update the version number of the theme gem. For example:
 
@@ -32,7 +32,7 @@ https://github.com/cotes2020/chirpy-starter/compare/<older_version>...<newer_ver
 For instance, to upgrade from `v4.0.0` to `v5.0.0`, visit:  
 _<https://github.com/cotes2020/chirpy-starter/compare/v4.0.0...v5.0.0>_
 
-## Upgrade the Fork
+## Upgrade the fork
 
 If you forked from the source project (there will be `gemspec` in the `Gemfile` of your site), merge the [latest upstream tags][latest-tag] into your Jekyll site to complete the upgrade.
 The merge is likely to conflict with your local modifications. Please be patient and careful when resolving these conflicts.
@@ -49,7 +49,7 @@ Then make sure to add them to your repository files:
 git add assets/js/dist _sass/dist -f
 ```
 
-## Major Version Upgrades
+## Major version upgrades
 
 When upgrading to a **Major** version, it's important to read the [release notes][release-notes] for that version to understand any changes in project configuration.
 
