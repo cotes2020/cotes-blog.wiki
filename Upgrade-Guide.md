@@ -1,64 +1,94 @@
 **Table of Contents**
 
 - [Upgrading from Starter](#upgrading-from-starter)
-  - [Adding a Remote Repository](#adding-a-remote-repository)
-  - [Upgrade to the Latest Version](#upgrade-to-the-latest-version)
+  - [Preparation](#preparation)
+    - [Adding Upstream](#adding-upstream)
+    - [Handling Submodule](#handling-submodule)
+  - [Fetch Updates](#fetch-updates)
 - [Upgrade the Fork](#upgrade-the-fork)
 - [Major Version Upgrades](#major-version-upgrades)
 
 ## Upgrading from Starter
 
-If your website was created using [`chirpy-starter`][starter], you can follow these steps to update your repository.
+If your website was created using [`chirpy-starter`][starter], follow these steps to update your repository.
 
-### Adding a Remote Repository
+### Preparation
 
-If this is your first time updating `chirpy-starter` via Git, start by adding the remote repository:
+The operations mentioned in this section only need to be performed once after cloning your repository locally.
+
+#### Adding Upstream
 
 ```console
-git remote add chirpy git@github.com:cotes2020/chirpy-starter.git
+git remote add chirpy https://github.com/cotes2020/chirpy-starter.git
 ```
 
-To verify that the remote was added successfully, run:
+Verify the remote was added successfully:
 
 ```console
 git remote -v
 ```
 
-You should see the following output:
+The output should include:
 
 ```log
-chirpy  git@github.com:cotes2020/chirpy-starter.git (fetch)
-chirpy  git@github.com:cotes2020/chirpy-starter.git (push)
-...
+chirpy  https://github.com/cotes2020/chirpy-starter.git (fetch)
+chirpy  https://github.com/cotes2020/chirpy-starter.git (push)
 ```
 
-### Upgrade to the Latest Version
+#### Handling Submodule
 
-1. Fetch upstream `chirpy`:
+If your workflow does not require the submodule `assets/lib`, run command:
+
+```console
+git config submodule.assets/lib.ignore all
+```
+
+This prevents the submodule from pulling files and taking up local disk space.
+
+### Fetch Updates
+
+The following steps need to be performed for each update.
+
+1. Fetch all tags from upstream:
 
    ```console
    git fetch chirpy --tags
    ```
 
-2. Merge the latest tag from upstream into your local branch. For example, to merge tag `v7.1.1` from upstream, run the command:
+2. Merge the latest tag from upstream into your local branch. For example, to merge tag `vX.Y.Z`, run:
 
    ```console
-   git merge --squash v7.1.1
+   git merge vX.Y.Z --squash --allow-unrelated-histories
    ```
 
-3. Update Git submodule `assets/lib`:
+3. If the list of conflicting files includes the submodule `assets/lib`:
+   - If you do not want to use the submodule, execute:
 
-   ```console
-   git -C assets/lib pull
-   ```
+     ```console
+     git restore --staged assets/lib
+     ```
 
-4. Resolve any remaining file conflicts manually. If you want to keep certain custom modifications, you can do that at this point as well. Once the conflicts are resolved, create a new commit to save the upgrade.
+   - If you have already initialized and enabled the submodule, follow the output hint:
+
+     ```
+     hint:  - go to submodule (assets/lib), and either merge commit <submodule_commit_hash>
+     ```
+
+     Record the `submodule_commit_hash` and update the local submodule:
+
+     ```console
+     git -C assets/lib merge <submodule_commit_hash>
+     ```
+
+4. Resolve any remaining file conflicts manually. Keep any custom modifications if needed.
+
+5. Once conflicts are resolved, create a new commit to save the upgrade:
 
    ```console
    git add . && git commit -m "chore: upgrade to X.Y.Z"
    ```
 
-5. Finally, update the local theme gems:
+6. Update the local theme gems:
 
    ```console
    bundle update
@@ -67,23 +97,23 @@ chirpy  git@github.com:cotes2020/chirpy-starter.git (push)
 ## Upgrade the Fork
 
 If you forked from the source project (there will be `gemspec` in the `Gemfile` of your site), merge the [latest upstream tags][latest-tag] into your Jekyll site to complete the upgrade.
-The merge is likely to conflict with your local modifications. Please be patient and careful when resolving these conflicts.
+The merge may conflict with your local modifications. Be patient and careful when resolving these conflicts.
 
-JS distribution files have been removed since [`v5.6.0`][v5.6.0], and Bootstrap CSS has been lean since [`v7.0.0`][v7.0.0]. Therefore, for all future upgrades, you should compile the CSS/JS files yourself.
+JS distribution files have been removed since [`v5.6.0`][v5.6.0], and Bootstrap CSS has been lean since [`v7.0.0`][v7.0.0]. For future upgrades, compile the CSS/JS files yourself:
 
 ```console
 npm run build
 ```
 
-Then make sure to add them to your repository files:
+Then add them to your repository files:
 
 ```console
-git add assets/js/dist _sass/dist -f
+git add assets/js/dist _sass/vendors -f
 ```
 
 ## Major Version Upgrades
 
-When upgrading to a **Major** version, it's important to read the [release notes][release-notes] for that version to understand any changes in project configuration.
+When upgrading to a **Major** version, read the [release notes][release-notes] for that version to understand any changes in project configuration.
 
 [starter]: https://github.com/cotes2020/chirpy-starter
 [latest-tag]: https://github.com/cotes2020/jekyll-theme-chirpy/tags
