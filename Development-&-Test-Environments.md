@@ -8,8 +8,6 @@
   - [Check commit messages](#check-commit-messages)
   - [Check the core functionality](#check-the-core-functionality)
   - [Check the SASS code style](#check-the-sass-code-style)
-- [Maintaining the project](#maintaining-the-project)
-  - [Managing the `hotfix` branches](#managing-the-hotfix-branches)
 
 ---
 
@@ -79,20 +77,6 @@ bash ./tools/test.sh
 ```console
 npm test
 ```
-
-## Maintaining the project
-
-### Managing the `hotfix` branches
-
-> The `hotfix` branch naming format is `hotfix/<MAJOR>.<MINOR>.<PATCH>`, e.g. `hotfix/3.2.1`.
-
-1. Create a new `hotfix` branch from the `production` branch (on GitHub).
-2. Commit the patch to the `hotfix` branch by:
-
-   1. Branching from `hotfix` and then committing patches to the new `patch` branch.
-   2. Creating a PR for the `patch` branch on GitHub, then squash merge it into the `hotfix` branch.
-
-3. When hotfixes are done, create a PR for the `hotfix` branch and merge it into the `production` branch using the `--no-ff` option.
 
 [front-matter]: https://jekyllrb.com/docs/front-matter/
 [html-compressor]: https://github.com/penibelst/jekyll-compress-html

@@ -10,6 +10,7 @@
 
 ## Misc
 
-- [Development](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Development-&-Test-Environments)
-- [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
 - [FAQ](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/FAQ)
+- [Upgrade Guide](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Upgrade-Guide)
+- [Development](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Development-&-Test-Environments)
+- [Maintenance](https://github.com/cotes2020/jekyll-theme-chirpy/wiki/Maintenance)
