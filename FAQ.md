@@ -6,7 +6,7 @@
 ---
 
 ## Why is there a blank page after the website is deployed to GitHub Pages?
-  
+
 Please take the time to read the [tutorial on deployment](https://chirpy.cotes.page/posts/getting-started/#deployment).
 
 ## Why isn't the website content updated immediately?

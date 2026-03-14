@@ -28,9 +28,3 @@ The `hotfix` branch naming format is `hotfix/<MAJOR>.<MINOR>.<PATCH>`, e.g. `hot
 
 3. When hotfixes are done, create a PR for the `hotfix` branch and merge it into the `production` branch using the `--no-ff` option.
 4. Delete this branch.
-
-[front-matter]: https://jekyllrb.com/docs/front-matter/
-[html-compressor]: https://github.com/penibelst/jekyll-compress-html
-[ci]: https://en.wikipedia.org/wiki/Continuous_integration
-[commitlint]: https://commitlint.js.org/
-

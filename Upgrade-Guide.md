@@ -70,7 +70,7 @@ The following steps need to be performed for each update.
 
    - If you have already initialized and enabled the submodule, follow the output hint:
 
-     ```
+     ```text
      hint:  - go to submodule (assets/lib), and either merge commit <submodule_commit_hash>
      ```
 
