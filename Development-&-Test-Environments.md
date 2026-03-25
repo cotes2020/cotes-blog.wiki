@@ -59,7 +59,7 @@ This project has [CI][ci] enabled. To ensure your Pull Request passes the tests,
 
 ### Check commit messages
 
-Once you've run `npm install` in the root directory of the repository, [`commit-lint`][commitlint] is activated. Every commit you create will be checked to ensure it meets the requirements of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Once you've run `npm install` in the root directory of the repository, [`commitlint`][commitlint] is activated. Every commit you create will be checked to ensure it meets the requirements of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 > [!IMPORTANT]
 > If you use a Node version manager and want to use Git hooks through Git GUIs, you might encounter a "command not found" error when committing your changes.

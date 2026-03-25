@@ -96,7 +96,7 @@ The following steps need to be performed for each update.
 
 ## Upgrade the Fork
 
-If you forked from the source project (there will be `gemspec` in the `Gemfile` of your site), merge the [latest upstream tags][latest-tag] into your Jekyll site to complete the upgrade.
+If you forked from the source project (there will be a `gemspec` in the `Gemfile` of your site), merge the [latest upstream tags][latest-tag] into your Jekyll site to complete the upgrade.
 The merge may conflict with your local modifications. Be patient and careful when resolving these conflicts.
 
 JS distribution files have been removed since [`v5.6.0`][v5.6.0], and Bootstrap CSS has been lean since [`v7.0.0`][v7.0.0]. For future upgrades, compile the CSS/JS files yourself:
