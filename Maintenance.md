@@ -1,11 +1,11 @@
-**Table of Contents**
+**Table of contents**
 
-- [Releasing a New Version](#releasing-a-new-version)
-- [Managing the Hotfix Branches](#managing-the-hotfix-branches)
+- [Releasing a new version](#releasing-a-new-version)
+- [Managing the hotfix branches](#managing-the-hotfix-branches)
 
 ---
 
-## Releasing a New Version
+## Releasing a new version
 
 To release a new **Major** or **Minor** version, perform a *no fast-forward* merge from the `master` branch into the `production` branch.
 
@@ -16,7 +16,7 @@ When GitHub Actions detects updates to the `production` branch, it will automati
 > [!IMPORTANT]
 > Please **do not enable** any check tools such as `Codacy Static Code Analysis` or `commitlint` under the repository’s branch protection rule *Require status checks to pass before merging*. Doing so will prevent GitHub Actions from pushing commits to the `master` branch, which will cause the automated release process to fail.
 
-## Managing the Hotfix Branches
+## Managing the hotfix branches
 
 The `hotfix` branch naming format is `hotfix/<MAJOR>.<MINOR>.<PATCH>`, e.g. `hotfix/3.2.1`. It is a temporary branch with a life cycle:
 

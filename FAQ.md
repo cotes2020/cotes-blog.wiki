@@ -1,4 +1,4 @@
-**Table of Contents**
+**Table of contents**
 
 - [Why is there a blank page after the website is deployed to GitHub Pages?](#why-is-there-a-blank-page-after-the-website-is-deployed-to-github-pages)
 - [Why isn't the website content updated immediately?](#why-isnt-the-website-content-updated-immediately)

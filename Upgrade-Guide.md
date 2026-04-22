@@ -1,12 +1,12 @@
-**Table of Contents**
+**Table of contents**
 
 - [Upgrading from Starter](#upgrading-from-starter)
   - [Preparation](#preparation)
-    - [Adding Upstream](#adding-upstream)
-    - [Handling Submodule](#handling-submodule)
-  - [Fetch Updates](#fetch-updates)
-- [Upgrade the Fork](#upgrade-the-fork)
-- [Major Version Upgrades](#major-version-upgrades)
+    - [Adding upstream](#adding-upstream)
+    - [Handling submodule](#handling-submodule)
+  - [Fetch updates](#fetch-updates)
+- [Upgrade the fork](#upgrade-the-fork)
+- [Major version upgrades](#major-version-upgrades)
 
 ## Upgrading from Starter
 
@@ -16,7 +16,7 @@ If your website was created using [`chirpy-starter`][starter], follow these step
 
 The operations mentioned in this section only need to be performed once after cloning your repository locally.
 
-#### Adding Upstream
+#### Adding upstream
 
 ```console
 git remote add chirpy https://github.com/cotes2020/chirpy-starter.git
@@ -35,7 +35,7 @@ chirpy  https://github.com/cotes2020/chirpy-starter.git (fetch)
 chirpy  https://github.com/cotes2020/chirpy-starter.git (push)
 ```
 
-#### Handling Submodule
+#### Handling submodule
 
 If your workflow does not require the submodule `assets/lib`, run command:
 
@@ -45,7 +45,7 @@ git config submodule.assets/lib.ignore all
 
 This prevents the submodule from pulling files and taking up local disk space.
 
-### Fetch Updates
+### Fetch updates
 
 The following steps need to be performed for each update.
 
@@ -94,7 +94,7 @@ The following steps need to be performed for each update.
    bundle update
    ```
 
-## Upgrade the Fork
+## Upgrade the fork
 
 If you forked from the source project (there will be a `gemspec` in the `Gemfile` of your site), merge the [latest upstream tags][latest-tag] into your Jekyll site to complete the upgrade.
 The merge may conflict with your local modifications. Be patient and careful when resolving these conflicts.
@@ -111,7 +111,7 @@ Then add them to your repository files:
 git add assets/js/dist _sass/vendors -f
 ```
 
-## Major Version Upgrades
+## Major version upgrades
 
 When upgrading to a **Major** version, read the [release notes][release-notes] for that version to understand any changes in project configuration.
 

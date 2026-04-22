@@ -1,4 +1,4 @@
-**Table of Contents**
+**Table of contents**
 
 - [Startup](#startup)
 - [Modifying JavaScript](#modifying-javascript)
